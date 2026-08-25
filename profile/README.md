@@ -4,9 +4,9 @@ Organisation dédiée à des projets techniques autour de l’infrastructure, de
 
 ## Statistiques
 
-[![Stats](https://github-stats-extended.vercel.app/api?username=Coxyz&theme=dark&title=Coxyz%20-%20Stats)](https://github.com/Coxyz/.github)
-[![Langages](https://github-stats-extended.vercel.app/api/top-langs?username=Coxyz&layout=compact&theme=dark&title=Coxyz%20-%20Langages)](https://github.com/Coxyz/.github)
-[![Streak](https://streak-stats.demolab.com/?user=Coxyz&theme=dark)](https://github.com/Coxyz/.github)
+[![Stats](https://github-stats-extended.vercel.app/api/orgs/Coxyz?theme=dark&title=Coxyz%20-%20Stats)](https://github.com/Coxyz/.github)
+[![Langages](https://github-stats-extended.vercel.app/api/orgs/Coxyz/top-langs?layout=compact&theme=dark&title=Coxyz%20-%20Langages)](https://github.com/Coxyz/.github)
+[![Streak](https://streak-stats.demolab.com/?user=Ekyoz&theme=dark)](https://github.com/Coxyz/.github)
 
 ## Projets mis en avant
 
