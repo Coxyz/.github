@@ -6,15 +6,14 @@ Organisation dédiée à des projets techniques autour de l’infrastructure, de
 
 [![Stats](https://github-stats-extended.vercel.app/api/orgs/Coxyz?theme=dark&title=Coxyz%20-%20Stats)](https://github.com/Coxyz/.github)
 [![Langages](https://github-stats-extended.vercel.app/api/orgs/Coxyz/top-langs?layout=compact&theme=dark&title=Coxyz%20-%20Langages)](https://github.com/Coxyz/.github)
-[![Streak](https://streak-stats.demolab.com/?user=Ekyoz&theme=dark)](https://github.com/Coxyz/.github)
 
-## Projets mis en avant
+## Projets Coxyz
 
-- [SoundMapping](https://github.com/Coxyz/SoundMapping) — routage audio par application
-- [Clixz](https://github.com/Coxyz/Clixz) — vérification des permissions d’infrastructure
-- [Terminal](https://github.com/Coxyz/Terminal) — scripts de configuration et de mise à jour des postes
-- [PlanningMaker](https://github.com/Coxyz/PlanningMaker) — génération d’agendas via IA et Home Assistant
-- [MeteoFranceCard](https://github.com/Coxyz/MeteoFranceCard) — carte Home Assistant pour la météo
+[![SoundMapping](https://github-stats-extended.vercel.app/api/pin?username=Coxyz&repo=SoundMapping&theme=dark&title=SoundMapping)](https://github.com/Coxyz/SoundMapping)
+[![Clixz](https://github-stats-extended.vercel.app/api/pin?username=Coxyz&repo=Clixz&theme=dark&title=Clixz)](https://github.com/Coxyz/Clixz)
+[![Terminal](https://github-stats-extended.vercel.app/api/pin?username=Coxyz&repo=Terminal&theme=dark&title=Terminal)](https://github.com/Coxyz/Terminal)
+[![PlanningMaker](https://github-stats-extended.vercel.app/api/pin?username=Coxyz&repo=PlanningMaker&theme=dark&title=PlanningMaker)](https://github.com/Coxyz/PlanningMaker)
+[![MeteoFranceCard](https://github-stats-extended.vercel.app/api/pin?username=Coxyz&repo=MeteoFranceCard&theme=dark&title=MeteoFranceCard)](https://github.com/Coxyz/MeteoFranceCard)
 
 ## Domaines couverts
 
