@@ -2,14 +2,11 @@
 
 Organisation dédiée à des projets techniques autour de l’infrastructure, de la domotique et des applications internes.
 
-## À propos
+## Statistiques
 
-Coxyz centralise des repositories liés à :
-
-- l’administration système et réseau
-- l’automatisation et la domotique
-- les services web et utilitaires
-- les composants réutilisables pour l’écosystème maison
+[![Stats](https://github-stats-extended.vercel.app/api?username=Coxyz&theme=dark&title=Coxyz%20-%20Stats)](https://github.com/Coxyz/.github)
+[![Langages](https://github-stats-extended.vercel.app/api/top-langs?username=Coxyz&layout=compact&theme=dark&title=Coxyz%20-%20Langages)](https://github.com/Coxyz/.github)
+[![Streak](https://streak-stats.demolab.com/?user=Coxyz&theme=dark)](https://github.com/Coxyz/.github)
 
 ## Projets mis en avant
 
@@ -27,7 +24,7 @@ Coxyz centralise des repositories liés à :
 - Home Assistant, ESPHome et MQTT
 - Outils de maintenance et d’automatisation
 
-## Contact / contribution
+## Contribution
 
 Les contributions suivent les règles et standards définis dans les repositories concernés.
 
